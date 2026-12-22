@@ -1,14 +1,1001 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#19000d"><title>A little surprise for you 💗</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
-*{box-sizing:border-box}body{margin:0;background:#17000b;color:#fff2f5;font-family:'DM Sans',sans-serif;overflow-x:hidden}.screen{position:fixed;inset:0;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden;transition:opacity .65s,transform .65s;z-index:2}.hidden{opacity:0;pointer-events:none;transform:scale(1.025);z-index:0}
-#loader{flex-direction:column;gap:18px;background:radial-gradient(ellipse at center,#7d123f,#350019 48%,#150009)}.loaderheart{font-size:78px;filter:drop-shadow(0 0 24px #ff478d);animation:beat 1s infinite}.loadertxt{font:italic 27px 'Playfair Display'}.bar{width:150px;height:3px;background:#ffffff30;overflow:hidden;border-radius:9px}.bar:after{content:"";display:block;height:100%;width:0;background:#ff83ac;animation:load 1.8s ease forwards}@keyframes load{to{width:100%}}@keyframes beat{50%{transform:scale(1.18)}}
-#intro{background:radial-gradient(ellipse at 50% 40%,#74113d,#3b001e 48%,#160009)}#intro:before,#intro:after{content:"";position:absolute;width:78vmin;height:78vmin;border:1px solid #ff78a522;border-radius:50%;animation:spin 30s linear infinite}#intro:after{width:61vmin;height:61vmin;border-style:dashed;animation-direction:reverse}@keyframes spin{to{transform:rotate(360deg)}}.content{position:relative;z-index:1;max-width:720px}.envelope{font-size:58px;margin-bottom:18px;filter:drop-shadow(0 7px 18px #ff2d7555);animation:bob 3s infinite}@keyframes bob{50%{transform:translateY(-10px) rotate(3deg)}}h1{font:800 clamp(40px,8vw,70px)/1.12 'Playfair Display';margin:0 auto 42px;text-shadow:0 5px 30px #ff4b8840}h1 span,.accent{color:#ff9cbd}.enter,.action{border:3px solid #ffd35d;border-radius:100px;padding:18px 42px;background:linear-gradient(110deg,#ff3e83,#ff176b);color:white;font:700 19px 'DM Sans';cursor:pointer;box-shadow:0 0 0 7px #ffcf4b20,0 15px 45px #ff176b50;transition:.25s}.enter:hover,.action:hover{transform:translateY(-4px) scale(1.03)}.hint{font-size:12px;letter-spacing:1px;color:#f5b6ca;margin-top:25px}.float{position:absolute;bottom:-50px;color:#ff4e91;opacity:.7;animation:rise linear infinite;filter:drop-shadow(0 0 8px #ff176b)}@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
-#story{display:block;overflow-y:auto;background:radial-gradient(ellipse at 50% 0%,#621032,#21000f 58%,#130008);padding:0 20px 55px}.top{display:flex;justify-content:space-between;max-width:900px;margin:auto;padding:24px 0;color:#f6b8cc;font-size:11px;letter-spacing:1.6px;text-transform:uppercase}.top b{font:600 21px 'Playfair Display';text-transform:none;letter-spacing:0;color:white}.wrap{max-width:850px;margin:7vh auto 0}.tag{color:#ffd35d;font-size:11px;letter-spacing:3px;text-transform:uppercase}.heading{font:600 clamp(40px,7vw,68px)/1.12 'Playfair Display';margin:18px 0}.copy{max-width:560px;margin:auto;color:#f0cbd7;line-height:1.9;font-size:15px}.divider{color:#ff5a96;font-size:25px;margin:35px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:48px 0}.card{border:1px solid #ff9fbd35;background:linear-gradient(145deg,#ffffff12,#ffffff04);border-radius:19px;padding:25px 18px;min-height:180px;text-align:left}.num{color:#ff83ac;font:600 29px 'Playfair Display'}.card h3{font:600 21px 'Playfair Display';margin:15px 0 8px}.card p{font-size:13px;line-height:1.7;color:#e8c6d2;margin:0}.note{margin:50px auto 65px;padding:38px 25px;max-width:680px;border:1px solid #ffb4ca45;border-radius:22px;background:#ffffff09}.note p{font:italic 500 clamp(23px,4vw,34px)/1.45 'Playfair Display';margin:0}.question{padding:65px 20px 50px;background:linear-gradient(140deg,#510c2c,#260014);border:1px solid #ff9fbd38;border-radius:26px;max-width:760px;margin:0 auto 30px}.question h2{font:600 clamp(37px,6vw,58px)/1.15 'Playfair Display';margin:15px 0}.question p{color:#f0cbd7;line-height:1.8}.actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:27px}.action{border:0;padding:15px 25px;font-size:14px}.maybe{background:transparent;border:1px solid #ffb2ca88;color:white;box-shadow:none}#answer{min-height:42px;margin-top:25px;color:#ff9dbb;font:italic 24px 'Playfair Display'}footer{padding:20px;color:#c28da2;font-size:11px;letter-spacing:2px}@media(max-width:650px){.cards{grid-template-columns:1fr;gap:12px;margin:35px 0}.card{min-height:auto;padding:21px}.wrap{margin-top:6vh}.question{padding:45px 17px}.enter{font-size:17px;padding:17px 34px}}@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;scroll-behavior:auto!important}}
-</style></head><body>
-<section class="screen" id="loader"><div class="loaderheart">💗</div><div class="loadertxt">Preparing a little love…</div><div class="bar"></div></section>
-<section class="screen hidden" id="intro"><div class="content"><div class="envelope">💌</div><h1> Vivek Yadav has a question<br>for someone <span>special</span></h1><button class="enter" onclick="enterStory()">Tap to enter 💖</button><div class="hint">A tiny surprise, made just for you</div></div></section>
-<main class="screen hidden" id="story"><div class="top"><b>♡ just for you</b><span>A LITTLE LOVE STORY</span></div><div class="wrap"><div class="tag">Before I ask you something…</div><h2 class="heading">You make ordinary<br>moments feel <em class="accent">magical.</em></h2><p class="copy">I wanted to make something a little different for you. Not a big speech, not a perfect poem — just a small corner of the internet to say that you make my days brighter.</p><div class="divider">♡　✦　♡</div><div class="tag">A few things I adore</div><div class="cards"><article class="card"><div class="num">01</div><h3>Your smile</h3><p>It has a way of making even the busiest day feel lighter.</p></article><article class="card"><div class="num">02</div><h3>Your little ways</h3><p>The small things you do without realizing how lovely they are.</p></article><article class="card"><div class="num">03</div><h3>That feeling</h3><p>How one thought of you can turn a normal moment into a happy one.</p></article></div><div class="note"><p>“If I could choose one place to be, it would be wherever your smile is.”</p></div><section class="question"><div class="tag">Okay… here's my question</div><div style="font-size:38px;margin:15px">💗</div><h2>Will you make<br>this story <em class="accent">ours?</em></h2><p>No pressure. Just a little question from someone who thinks you're pretty special.</p><div class="actions"><button class="action" onclick="yes()">Yes, of course! 💖</button><button class="action maybe" onclick="maybe()">I need a moment…</button></div><div id="answer" aria-live="polite"></div></section><footer>MADE WITH A LITTLE EXTRA LOVE · AJAY ♡</footer></div></main>
-<script>
-const loader=document.getElementById('loader'),intro=document.getElementById('intro'),story=document.getElementById('story');function show(el){[loader,intro,story].forEach(x=>x.classList.add('hidden'));el.classList.remove('hidden')}function floaties(parent,n){for(let i=0;i<n;i++){let h=document.createElement('span');h.className='float';h.textContent=['♥','♡','✦','💗'][i%4];h.style.left=Math.random()*100+'%';h.style.animationDuration=(7+Math.random()*8)+'s';h.style.animationDelay=(-Math.random()*12)+'s';h.style.fontSize=(15+Math.random()*22)+'px';parent.appendChild(h)}}floaties(intro,18);setTimeout(()=>show(intro),2100);function enterStory(){show(story);story.scrollTop=0;floaties(story,12)}function yes(){document.getElementById('answer').textContent='You just made my heart so happy! 💖';for(let i=0;i<35;i++){let h=document.createElement('span');h.className='float';h.textContent=['💗','♥','✨'][i%3];h.style.left=Math.random()*100+'%';h.style.animationDuration=(3+Math.random()*3)+'s';h.style.fontSize=(20+Math.random()*22)+'px';story.appendChild(h);setTimeout(()=>h.remove(),6500)}}function maybe(){document.getElementById('answer').textContent='Take all the time you need. I’ll be right here. ♡'}
-</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>A Special Question from Ankit 💌</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display, Great Vibes, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* =========================================
+       LUXURY ROMANTIC THEME & CUSTOM ANIMATIONS
+       ========================================= */
+    :root {
+      --bg-deep: #14040a;
+      --bg-velvet: #260714;
+      --bg-plum: #1b0618;
+      --rose-gold: #e6b89c;
+      --rose-gold-bright: #f7d6bf;
+      --pink-glow: #ff4d8d;
+      --pink-soft: #ff94b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 25%, #330b1c 0%, #1a050f 55%, #0d0207 100%);
+      color: #fff5f8;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .font-serif-luxury {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .font-script {
+      font-family: 'Great Vibes', cursive;
+    }
+
+    /* Fullscreen Ambient Canvas */
+    #ambientCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* Soft Radial Ambient Glow Orbs */
+    .ambient-orb {
+      position: fixed;
+      border-radius: 9999px;
+      filter: blur(80px);
+      opacity: 0.28;
+      pointer-events: none;
+      z-index: 0;
+      animation: orbFloat 12s ease-in-out infinite alternate;
+    }
+
+    @keyframes orbFloat {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(25px, -25px) scale(1.12); }
+    }
+
+    /* Multi-Screen Container & Smooth Transitions */
+    .screen {
+      position: fixed;
+      inset: 0;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(18px) scale(0.98);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0.85s;
+      overflow-y: auto;
+    }
+
+    .screen.active {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0) scale(1);
+    }
+
+    /* Luxury Glassmorphism Card */
+    .glass-card {
+      background: linear-gradient(145deg, rgba(56, 14, 32, 0.62), rgba(24, 5, 14, 0.78));
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(230, 184, 156, 0.26);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55),
+                  inset 0 1px 1px rgba(255, 224, 235, 0.16),
+                  0 0 40px rgba(255, 77, 141, 0.12);
+    }
+
+    /* Glowing Pink & Rose-Gold Primary Button */
+    .btn-romantic {
+      background: linear-gradient(135deg, #ff4d8d 0%, #d93870 50%, #e6b89c 100%);
+      background-size: 200% 200%;
+      color: #ffffff;
+      border: 1px solid rgba(255, 224, 210, 0.45);
+      box-shadow: 0 10px 30px rgba(255, 77, 141, 0.42),
+                  0 0 18px rgba(230, 184, 156, 0.3);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.28s ease,
+                  background-position 0.5s ease;
+      animation: shimmerBtn 4s ease infinite;
+    }
+
+    .btn-romantic:hover {
+      background-position: 100% 50%;
+      box-shadow: 0 14px 36px rgba(255, 77, 141, 0.62),
+                  0 0 26px rgba(230, 184, 156, 0.48);
+      transform: translateY(-2px) scale(1.03);
+    }
+
+    .btn-romantic:active {
+      transform: scale(0.97);
+    }
+
+    @keyframes shimmerBtn {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    /* Subtle Secondary Button */
+    .btn-subtle {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(230, 184, 156, 0.32);
+      color: #f7d6bf;
+      backdrop-filter: blur(10px);
+      transition: all 0.25s ease;
+    }
+
+    .btn-subtle:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 148, 184, 0.55);
+    }
+
+    /* Pulsing Heart Animation */
+    .heart-pulse {
+      animation: heartBeat 1.45s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+      filter: drop-shadow(0 0 22px rgba(255, 77, 141, 0.75));
+    }
+
+    @keyframes heartBeat {
+      0% { transform: scale(1); }
+      14% { transform: scale(1.16); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.14); }
+      70% { transform: scale(1); }
+      100% { transform: scale(1); }
+    }
+
+    /* Radiating Pulse Ring */
+    .pulse-ring {
+      position: absolute;
+      inset: -12px;
+      border-radius: 9999px;
+      border: 1.5px solid rgba(255, 107, 157, 0.45);
+      animation: ringExpand 2.2s cubic-bezier(0.165, 0.84, 0.44, 1) infinite;
+    }
+
+    @keyframes ringExpand {
+      0% { transform: scale(0.85); opacity: 0.85; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+
+    /* =========================================
+       INTERACTIVE WAX-SEALED ENVELOPE (SCREEN 3)
+       ========================================= */
+    .envelope-wrapper {
+      position: relative;
+      width: 290px;
+      height: 195px;
+      cursor: pointer;
+      perspective: 1000px;
+      transition: transform 0.4s ease, opacity 0.6s ease;
+    }
+
+    .envelope-wrapper:hover {
+      transform: translateY(-4px) scale(1.02);
+    }
+
+    .envelope-body {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(145deg, #4b1028, #2b0716);
+      border: 1px solid rgba(230, 184, 156, 0.45);
+      border-radius: 14px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55), 0 0 30px rgba(255, 77, 141, 0.18);
+      overflow: hidden;
+    }
+
+    /* Envelope inner fold lines */
+    .envelope-body::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(32deg, transparent 49%, rgba(230, 184, 156, 0.18) 50%, transparent 51%),
+                  linear-gradient(-32deg, transparent 49%, rgba(230, 184, 156, 0.18) 50%, transparent 51%);
+      pointer-events: none;
+    }
+
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 105px;
+      background: linear-gradient(180deg, #5c1532 0%, #3b0b1f 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transform-origin: top center;
+      transition: transform 0.75s cubic-bezier(0.4, 0, 0.2, 1);
+      z-index: 3;
+      border-top: 1px solid rgba(230, 184, 156, 0.5);
+    }
+
+    .envelope-wrapper.opened .envelope-flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+
+    .wax-seal {
+      position: absolute;
+      top: 78px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 52px;
+      height: 52px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 35% 30%, #ff6b9d, #b81d52 65%, #7a0f33 100%);
+      border: 2px solid rgba(247, 214, 191, 0.65);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5), 0 0 18px rgba(255, 77, 141, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 4;
+      transition: transform 0.45s ease, opacity 0.45s ease;
+    }
+
+    .envelope-wrapper.opened .wax-seal {
+      transform: translateX(-50%) scale(0.4);
+      opacity: 0;
+    }
+
+    /* Love Letter Staggered Reveal */
+    .letter-card {
+      display: none;
+      opacity: 0;
+      transform: translateY(24px) scale(0.96);
+      transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .letter-card.visible {
+      display: block;
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .letter-line {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .letter-line.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer styling */
+    .brand-footer {
+      letter-spacing: 0.22em;
+      font-size: 0.68rem;
+      color: rgba(247, 214, 191, 0.68);
+      text-transform: uppercase;
+    }
+
+    /* Dodgeable No Button Smoothness */
+    #noBtn {
+      transition: left 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                  top 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.2s ease;
+    }
+  </style>
+</head>
+<body class="selection:bg-pink-500/40 selection:text-white">
+
+  <!-- Ambient Soft Glow Orbs -->
+  <div class="ambient-orb w-72 h-72 bg-pink-600 -top-16 -left-16"></div>
+  <div class="ambient-orb w-80 h-80 bg-rose-500 -bottom-20 -right-16" style="animation-delay: -5s;"></div>
+
+  <!-- Full-Screen Animated Hearts, Stardust & Fireworks Canvas -->
+  <canvas id="ambientCanvas"></canvas>
+
+  <!-- Floating Audio Toggle Button (Top Right) -->
+  <button
+    id="audioToggle"
+    aria-label="Toggle Romantic Music"
+    class="fixed top-4 right-4 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full glass-card text-xs font-medium text-rose-100 hover:border-pink-400/60 transition-all active:scale-95"
+  >
+    <span id="audioIcon" class="text-base leading-none">🎵</span>
+    <span id="audioLabel" class="hidden sm:inline tracking-wide">Sound On</span>
+  </button>
+
+  <!-- =========================================================
+       SCREEN 1: LOADING THE LOVE
+       ========================================================= -->
+  <section id="screen-1" class="screen active">
+    <div class="flex flex-col items-center text-center max-w-sm w-full px-4">
+      <!-- Pulsing Heart Icon -->
+      <div class="relative mb-8 flex items-center justify-center">
+        <div class="pulse-ring"></div>
+        <div class="pulse-ring" style="animation-delay: 0.8s;"></div>
+        <svg class="w-20 h-20 text-pink-500 heart-pulse" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </div>
+
+      <!-- Rotating Romantic Loading Message -->
+      <p id="loadingText" class="font-serif-luxury italic text-xl sm:text-2xl text-rose-100 mb-6 min-h-[2rem] transition-opacity duration-300">
+        Loading the love...
+      </p>
+
+      <!-- Smooth Progress Bar -->
+      <div class="w-full max-w-[260px] h-1.5 bg-white/10 rounded-full overflow-hidden border border-rose-200/15">
+        <div id="loadingBar" class="h-full w-0 rounded-full bg-gradient-to-r from-pink-500 via-rose-400 to-amber-200 transition-all duration-150"></div>
+      </div>
+
+      <span id="loadingPercent" class="mt-3 text-xs tracking-widest text-rose-200/70">0%</span>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCREEN 2: WELCOME SCREEN
+       ========================================================= -->
+  <section id="screen-2" class="screen">
+    <div class="w-full max-w-md flex flex-col items-center text-center my-auto">
+      <div class="glass-card rounded-3xl p-8 sm:p-10 w-full relative overflow-hidden">
+        <!-- Delicate Top Accent -->
+        <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-pink-500/15 border border-rose-200/30 mb-6 shadow-inner">
+          <span class="text-3xl">💌</span>
+        </div>
+
+        <p class="font-script text-3xl text-rose-200 mb-2">A little note for you</p>
+
+        <h1 class="font-serif-luxury text-2xl sm:text-3xl font-semibold leading-snug text-white mb-4">
+          💌 Ankit has a question for someone special
+        </h1>
+
+        <p class="text-sm sm:text-base text-rose-100/80 font-light leading-relaxed mb-8">
+          Take a deep breath and tap below...
+        </p>
+
+        <button
+          id="enterBtn"
+          class="btn-romantic w-full sm:w-auto px-9 py-4 rounded-full font-semibold text-base tracking-wide inline-flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <span>Tap to Enter 💖</span>
+        </button>
+      </div>
+
+      <footer class="brand-footer mt-8 text-center">
+        MADE WITH A LITTLE EXTRA LOVE · ANKIT ♡
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCREEN 3: INTERACTIVE LOVE LETTER / STORY
+       ========================================================= -->
+  <section id="screen-3" class="screen">
+    <div class="w-full max-w-lg flex flex-col items-center text-center my-auto py-6">
+      <!-- Envelope Stage (Before Opening) -->
+      <div id="envelopeStage" class="flex flex-col items-center">
+        <p class="font-script text-3xl sm:text-4xl text-rose-200 mb-2">For Your Eyes Only</p>
+        <p class="text-sm text-rose-100/75 mb-8">Tap the wax seal to open Ankit's letter</p>
+
+        <div id="envelope" class="envelope-wrapper" role="button" tabindex="0" aria-label="Open Love Letter">
+          <div class="envelope-flap"></div>
+          <div class="wax-seal">
+            <span class="font-serif-luxury text-lg font-bold text-rose-50">A</span>
+          </div>
+          <div class="envelope-body flex flex-col items-center justify-end pb-5">
+            <span class="text-xs tracking-[0.25em] uppercase text-rose-200/70">From Ankit</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Opened Love Letter Card -->
+      <div id="letterCard" class="letter-card glass-card rounded-3xl p-7 sm:p-10 w-full text-left relative">
+        <div class="flex items-center justify-between border-b border-rose-200/20 pb-4 mb-6">
+          <span class="font-script text-3xl text-rose-200">My Dearest,</span>
+          <span class="text-xl">🌹</span>
+        </div>
+
+        <div class="space-y-4 text-rose-50/90 text-sm sm:text-base leading-relaxed font-light">
+          <p class="letter-line">
+            From the very first moment our paths crossed, something quietly shifted inside my world. Every ordinary day started feeling warmer, brighter, and infinitely more meaningful just because you are in it.
+          </p>
+          <p class="letter-line">
+            Your smile is my favorite sight, your laugh is my favorite melody, and every little memory we share is something I hold close to my heart.
+          </p>
+          <p class="letter-line">
+            I didn't want to ask you in an ordinary way—because you are anything but ordinary to me. So I built this tiny corner of the universe just to tell you how much you mean to me...
+          </p>
+          <p class="letter-line font-serif-luxury italic text-rose-200 text-base sm:text-lg pt-2">
+            — Always yours, Ankit ♡
+          </p>
+        </div>
+
+        <div class="mt-8 text-center">
+          <button
+            id="toProposalBtn"
+            class="btn-romantic w-full sm:w-auto px-8 py-3.5 rounded-full font-semibold text-base tracking-wide inline-flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>Read My Question ✨</span>
+          </button>
+        </div>
+      </div>
+
+      <footer class="brand-footer mt-8 text-center">
+        MADE WITH A LITTLE EXTRA LOVE · ANKIT ♡
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCREEN 4: THE PROPOSAL
+       ========================================================= -->
+  <section id="screen-4" class="screen">
+    <div class="w-full max-w-md flex flex-col items-center text-center my-auto">
+      <div class="glass-card rounded-3xl p-8 sm:p-10 w-full relative">
+        <!-- Glowing Heart Centerpiece -->
+        <div class="relative inline-flex items-center justify-center mb-6">
+          <div class="pulse-ring"></div>
+          <svg class="w-16 h-16 text-pink-500 heart-pulse" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </div>
+
+        <p class="font-script text-3xl text-rose-200 mb-2">One Question...</p>
+
+        <h2 class="font-serif-luxury text-3xl sm:text-4xl font-bold text-white mb-3">
+          Will you be mine?
+        </h2>
+
+        <p id="proposalHint" class="text-sm text-rose-100/80 font-light mb-9 min-h-[1.5rem]">
+          Ankit is waiting with his whole heart 💖
+        </p>
+
+        <!-- Interactive Yes / No Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-4 min-h-[72px]">
+          <button
+            id="yesBtn"
+            class="btn-romantic px-9 py-4 rounded-full font-semibold text-base sm:text-lg tracking-wide cursor-pointer z-20"
+          >
+            Yes 💖
+          </button>
+
+          <button
+            id="noBtn"
+            class="btn-subtle px-7 py-3.5 rounded-full font-medium text-sm sm:text-base cursor-pointer z-30"
+          >
+            No 🙈
+          </button>
+        </div>
+      </div>
+
+      <footer class="brand-footer mt-8 text-center">
+        MADE WITH A LITTLE EXTRA LOVE · ANKIT ♡
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCREEN 5: CELEBRATION REVEAL
+       ========================================================= -->
+  <section id="screen-5" class="screen">
+    <div class="w-full max-w-md flex flex-col items-center text-center my-auto py-4">
+      <div class="glass-card rounded-3xl p-8 sm:p-10 w-full relative overflow-hidden">
+        <div class="text-5xl sm:text-6xl mb-4 animate-bounce">💖</div>
+
+        <p class="font-script text-4xl text-rose-200 mb-1">Forever Starts Now</p>
+
+        <h2 class="font-serif-luxury text-3xl sm:text-4xl font-bold text-white mb-3">
+          She Said Yes! 💖
+        </h2>
+
+        <p class="text-base sm:text-lg text-rose-100/90 font-light leading-relaxed mb-6">
+          You just made Ankit the happiest person alive!
+        </p>
+
+        <!-- Keepsake Card -->
+        <div class="rounded-2xl bg-white/5 border border-rose-200/25 p-5 mb-7 text-sm text-rose-100/85 space-y-2">
+          <p class="font-serif-luxury italic text-rose-200 text-base">“Two hearts, one beautiful story.”</p>
+          <p class="text-xs tracking-widest uppercase text-rose-200/70">Sealed with love · Ankit ♡</p>
+        </div>
+
+        <button
+          id="replayBtn"
+          class="btn-subtle px-7 py-3 rounded-full text-sm font-medium tracking-wide cursor-pointer hover:text-white"
+        >
+          Replay Our Story ✨
+        </button>
+      </div>
+
+      <footer class="brand-footer mt-8 text-center">
+        MADE WITH A LITTLE EXTRA LOVE · ANKIT ♡
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       JAVASCRIPT: AUDIO, CANVAS ANIMATIONS & MULTI-SCREEN FLOW
+       ========================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* -----------------------------------------
+         1. WEB AUDIO API ROMANTIC SOUND ENGINE
+         ----------------------------------------- */
+      let audioCtx = null;
+      let isMuted = false;
+      let melodyInterval = null;
+      let audioInitialized = false;
+
+      const audioToggle = document.getElementById('audioToggle');
+      const audioIcon = document.getElementById('audioIcon');
+      const audioLabel = document.getElementById('audioLabel');
+
+      // Soft romantic pentatonic/major7 notes (Hz)
+      const romanticNotes = [261.63, 329.63, 392.00, 493.88, 523.25, 493.88, 392.00, 329.63];
+      let noteIndex = 0;
+
+      function initAudio() {
+        if (audioInitialized) return;
+        try {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContextClass) return;
+          audioCtx = new AudioContextClass();
+          audioInitialized = true;
+          if (!isMuted) startAmbientMelody();
+        } catch (e) {
+          // Gracefully ignore if browser blocks audio
+        }
+      }
+
+      function playTone(freq, duration = 0.8, volume = 0.045, type = 'sine') {
+        if (isMuted || !audioCtx) return;
+        try {
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+
+          gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(volume, audioCtx.currentTime + 0.08);
+          gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + duration + 0.05);
+        } catch (e) {}
+      }
+
+      function startAmbientMelody() {
+        if (melodyInterval) clearInterval(melodyInterval);
+        melodyInterval = setInterval(() => {
+          if (!isMuted && audioCtx && audioCtx.state === 'running') {
+            playTone(romanticNotes[noteIndex], 1.6, 0.028, 'sine');
+            noteIndex = (noteIndex + 1) % romanticNotes.length;
+          }
+        }, 1150);
+      }
+
+      function playChime() {
+        playTone(523.25, 0.6, 0.05, 'triangle');
+        setTimeout(() => playTone(659.25, 0.7, 0.045, 'sine'), 110);
+        setTimeout(() => playTone(783.99, 0.9, 0.04, 'sine'), 220);
+      }
+
+      function playDodgePop() {
+        playTone(440, 0.16, 0.04, 'sine');
+        setTimeout(() => playTone(587.33, 0.18, 0.035, 'sine'), 70);
+      }
+
+      function playCelebrationChord() {
+        const chord = [523.25, 659.25, 783.99, 987.77, 1046.50];
+        chord.forEach((n, idx) => {
+          setTimeout(() => playTone(n, 1.5, 0.055, 'triangle'), idx * 95);
+        });
+      }
+
+      audioToggle.addEventListener('click', () => {
+        initAudio();
+        isMuted = !isMuted;
+        audioIcon.textContent = isMuted ? '🔇' : '🎵';
+        audioLabel.textContent = isMuted ? 'Muted' : 'Sound On';
+        if (!isMuted && audioCtx) {
+          audioCtx.resume();
+          playChime();
+          startAmbientMelody();
+        }
+      });
+
+      /* -----------------------------------------
+         2. AMBIENT CANVAS (HEARTS, STARDUST & CONFETTI)
+         ----------------------------------------- */
+      const canvas = document.getElementById('ambientCanvas');
+      const ctx = canvas.getContext('2d');
+      let width = window.innerWidth;
+      let height = window.innerHeight;
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      const floatingHearts = [];
+      const stardust = [];
+      const confettiParticles = [];
+      let celebrationMode = false;
+
+      function resizeCanvas() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      // Create ambient floating hearts
+      for (let i = 0; i < 22; i++) {
+        floatingHearts.push({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          size: 7 + Math.random() * 11,
+          speedY: 0.25 + Math.random() * 0.55,
+          sway: Math.random() * Math.PI * 2,
+          swaySpeed: 0.01 + Math.random() * 0.015,
+          opacity: 0.14 + Math.random() * 0.28,
+          color: Math.random() > 0.4 ? '#ff4d8d' : '#e6b89c'
+        });
+      }
+
+      // Create stardust sparkles
+      for (let i = 0; i < 45; i++) {
+        stardust.push({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          r: 0.7 + Math.random() * 1.5,
+          alpha: Math.random(),
+          delta: 0.008 + Math.random() * 0.018
+        });
+      }
+
+      function drawHeartShape(x, y, size, color, alpha, rotation = 0) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(rotation);
+        ctx.globalAlpha = alpha;
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        const topCurveHeight = size * 0.3;
+        ctx.moveTo(0, topCurveHeight);
+        ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
+        ctx.bezierCurveTo(-size / 2, (size + topCurveHeight) / 2, 0, (size + topCurveHeight) / 1.35, 0, size);
+        ctx.bezierCurveTo(0, (size + topCurveHeight) / 1.35, size / 2, (size + topCurveHeight) / 2, size / 2, topCurveHeight);
+        ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function spawnCelebrationBurst(originX = width / 2, originY = height / 2) {
+        const colors = ['#ff4d8d', '#ff94b8', '#f7d6bf', '#ffd166', '#ffffff'];
+        for (let i = 0; i < 65; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = 2 + Math.random() * 6.5;
+          confettiParticles.push({
+            x: originX,
+            y: originY,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 2.5,
+            gravity: 0.085,
+            size: 6 + Math.random() * 9,
+            color: colors[Math.floor(Math.random() * colors.length)],
+            alpha: 1,
+            rotation: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 0.14,
+            isHeart: Math.random() > 0.35
+          });
+        }
+      }
+
+      function animateCanvas() {
+        ctx.clearRect(0, 0, width, height);
+
+        // Stardust
+        for (const s of stardust) {
+          s.alpha += s.delta;
+          if (s.alpha >= 0.85 || s.alpha <= 0.1) s.delta *= -1;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(247, 214, 191, ${s.alpha})`;
+          ctx.fill();
+        }
+
+        // Floating Hearts
+        for (const h of floatingHearts) {
+          h.y -= h.speedY;
+          h.sway += h.swaySpeed;
+          const drawX = h.x + Math.sin(h.sway) * 14;
+          if (h.y < -25) {
+            h.y = height + 25;
+            h.x = Math.random() * width;
+          }
+          drawHeartShape(drawX, h.y, h.size, h.color, h.opacity);
+        }
+
+        // Celebration Confetti & Hearts
+        for (let i = confettiParticles.length - 1; i >= 0; i--) {
+          const p = confettiParticles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += p.gravity;
+          p.rotation += p.rotSpeed;
+          p.alpha -= 0.008;
+
+          if (p.alpha <= 0 || p.y > height + 40) {
+            confettiParticles.splice(i, 1);
+            continue;
+          }
+
+          if (p.isHeart) {
+            drawHeartShape(p.x, p.y, p.size, p.color, p.alpha, p.rotation);
+          } else {
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rotation);
+            ctx.globalAlpha = p.alpha;
+            ctx.fillStyle = p.color;
+            ctx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size / 2);
+            ctx.restore();
+          }
+        }
+
+        // Periodic gentle fireworks while on Celebration screen
+        if (celebrationMode && Math.random() < 0.025) {
+          spawnCelebrationBurst(
+            width * (0.2 + Math.random() * 0.6),
+            height * (0.2 + Math.random() * 0.45)
+          );
+        }
+
+        requestAnimationFrame(animateCanvas);
+      }
+
+      /* -----------------------------------------
+         3. MULTI-SCREEN NAVIGATION CONTROLLER
+         ----------------------------------------- */
+      const screens = {
+        1: document.getElementById('screen-1'),
+        2: document.getElementById('screen-2'),
+        3: document.getElementById('screen-3'),
+        4: document.getElementById('screen-4'),
+        5: document.getElementById('screen-5')
+      };
+
+      function showScreen(num) {
+        Object.values(screens).forEach((el) => el.classList.remove('active'));
+        if (screens[num]) {
+          screens[num].classList.add('active');
+        }
+        celebrationMode = (num === 5);
+      }
+
+      /* -----------------------------------------
+         4. SCREEN 1: LOADING SEQUENCE
+         ----------------------------------------- */
+      const loadingBar = document.getElementById('loadingBar');
+      const loadingPercent = document.getElementById('loadingPercent');
+      const loadingText = document.getElementById('loadingText');
+
+      const loadingMessages = [
+        'Loading the love...',
+        'Gathering the sweetest memories...',
+        'Preparing something special...'
+      ];
+
+      function runLoadingSequence() {
+        let progress = 0;
+        let msgIndex = 0;
+        loadingText.textContent = loadingMessages[0];
+
+        const timer = setInterval(() => {
+          progress += 2;
+          if (progress > 100) progress = 100;
+
+          loadingBar.style.width = `${progress}%`;
+          loadingPercent.textContent = `${progress}%`;
+
+          const nextMsgIndex = progress < 38 ? 0 : progress < 74 ? 1 : 2;
+          if (nextMsgIndex !== msgIndex) {
+            msgIndex = nextMsgIndex;
+            loadingText.style.opacity = '0';
+            setTimeout(() => {
+              loadingText.textContent = loadingMessages[msgIndex];
+              loadingText.style.opacity = '1';
+            }, 180);
+          }
+
+          if (progress >= 100) {
+            clearInterval(timer);
+            setTimeout(() => showScreen(2), 450);
+          }
+        }, 62);
+      }
+
+      /* -----------------------------------------
+         5. SCREEN 2 -> SCREEN 3 (WELCOME)
+         ----------------------------------------- */
+      const enterBtn = document.getElementById('enterBtn');
+      enterBtn.addEventListener('click', () => {
+        initAudio();
+        playChime();
+        showScreen(3);
+      });
+
+      /* -----------------------------------------
+         6. SCREEN 3: INTERACTIVE ENVELOPE & LETTER
+         ----------------------------------------- */
+      const envelope = document.getElementById('envelope');
+      const envelopeStage = document.getElementById('envelopeStage');
+      const letterCard = document.getElementById('letterCard');
+      const letterLines = document.querySelectorAll('.letter-line');
+      const toProposalBtn = document.getElementById('toProposalBtn');
+      let envelopeOpened = false;
+
+      function openEnvelope() {
+        if (envelopeOpened) return;
+        envelopeOpened = true;
+        initAudio();
+        playChime();
+
+        envelope.classList.add('opened');
+
+        setTimeout(() => {
+          envelopeStage.style.display = 'none';
+          letterCard.classList.add('visible');
+
+          // Staggered fade-in for each romantic line
+          letterLines.forEach((line, index) => {
+            setTimeout(() => {
+              line.classList.add('show');
+            }, 220 + index * 420);
+          });
+        }, 720);
+      }
+
+      envelope.addEventListener('click', openEnvelope);
+      envelope.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openEnvelope();
+        }
+      });
+
+      toProposalBtn.addEventListener('click', () => {
+        playChime();
+        showScreen(4);
+      });
+
+      /* -----------------------------------------
+         7. SCREEN 4: PLAYFUL PROPOSAL (YES / NO)
+         ----------------------------------------- */
+      const yesBtn = document.getElementById('yesBtn');
+      const noBtn = document.getElementById('noBtn');
+      const proposalHint = document.getElementById('proposalHint');
+
+      const teasingLabels = [
+        'Are you sure? 🥺',
+        'Think again! 💭',
+        'Nice try 😉',
+        'You know you want to! 💖',
+        'Not an option! 🌹',
+        'Just say yes! ✨'
+      ];
+
+      let noAttempts = 0;
+
+      function dodgeNoButton(e) {
+        if (e) e.preventDefault();
+        initAudio();
+        playDodgePop();
+
+        noAttempts++;
+        const label = teasingLabels[(noAttempts - 1) % teasingLabels.length];
+        noBtn.textContent = label;
+
+        // Grow Yes button slightly more invitingly each time (capped for layout safety)
+        const scale = Math.min(1 + noAttempts * 0.08, 1.42);
+        yesBtn.style.transform = `scale(${scale})`;
+
+        proposalHint.textContent =
+          noAttempts >= 3
+            ? "Ankit's heart only accepts one answer 😉💖"
+            : 'Come on, you know the right button ✨';
+
+        // Move No button to a safe random position inside the viewport
+        const btnRect = noBtn.getBoundingClientRect();
+        const padding = 20;
+        const maxX = Math.max(padding, window.innerWidth - btnRect.width - padding);
+        const maxY = Math.max(padding + 60, window.innerHeight - btnRect.height - padding);
+
+        const randX = padding + Math.random() * (maxX - padding);
+        const randY = padding + 60 + Math.random() * (maxY - (padding + 60));
+
+        noBtn.style.position = 'fixed';
+        noBtn.style.left = `${randX}px`;
+        noBtn.style.top = `${randY}px`;
+      }
+
+      // Support both desktop hover and mobile touch/click
+      noBtn.addEventListener('mouseenter', dodgeNoButton);
+      noBtn.addEventListener('touchstart', dodgeNoButton, { passive: false });
+      noBtn.addEventListener('click', dodgeNoButton);
+
+      yesBtn.addEventListener('click', () => {
+        initAudio();
+        playCelebrationChord();
+        showScreen(5);
+        spawnCelebrationBurst(width / 2, height * 0.45);
+        setTimeout(() => spawnCelebrationBurst(width * 0.3, height * 0.35), 280);
+        setTimeout(() => spawnCelebrationBurst(width * 0.7, height * 0.35), 520);
+      });
+
+      /* -----------------------------------------
+         8. SCREEN 5: REPLAY OUR STORY
+         ----------------------------------------- */
+      const replayBtn = document.getElementById('replayBtn');
+      replayBtn.addEventListener('click', () => {
+        playChime();
+
+        // Reset Envelope State
+        envelopeOpened = false;
+        envelope.classList.remove('opened');
+        envelopeStage.style.display = 'flex';
+        letterCard.classList.remove('visible');
+        letterLines.forEach((line) => line.classList.remove('show'));
+
+        // Reset Proposal Buttons
+        noAttempts = 0;
+        noBtn.textContent = 'No 🙈';
+        noBtn.style.position = '';
+        noBtn.style.left = '';
+        noBtn.style.top = '';
+        yesBtn.style.transform = '';
+        proposalHint.textContent = 'Ankit is waiting with his whole heart 💖';
+
+        // Return to Screen 2 (Welcome)
+        showScreen(2);
+      });
+
+      /* -----------------------------------------
+         9. START ON WINDOW LOAD
+         ----------------------------------------- */
+      window.onload = function () {
+        animateCanvas();
+        runLoadingSequence();
+      };
+    })();
+  </script>
+</body>
+</html>

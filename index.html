@@ -1,93 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#180f1d">
-<title>A Little Love Story</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#19000d"><title>A little surprise for you 💗</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
-:root{--ink:#fff8f5;--muted:#d7c5cd;--pink:#f6a9bd;--rose:#d86b8d;--bg:#180f1d;--gold:#e9c99e}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 15% 15%,#71374b55,transparent 38%),radial-gradient(ellipse at 85% 70%,#49253f66,transparent 42%);z-index:-2}
-.grain{position:fixed;inset:0;opacity:.08;pointer-events:none;z-index:10;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
-nav{height:78px;display:flex;align-items:center;justify-content:space-between;max-width:1160px;margin:auto;padding:0 28px}
-.brand{font-family:'Playfair Display',serif;font-size:21px;letter-spacing:.4px}.brand span{color:var(--pink)}
-.nav-note{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#d5b9c5}
-.hero{min-height:calc(100svh - 78px);display:grid;place-items:center;text-align:center;padding:60px 22px 90px;position:relative}
-.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:24px}
-h1,h2{font-family:'Playfair Display',serif;font-weight:500}
-h1{font-size:clamp(54px,9vw,112px);line-height:.99;letter-spacing:-2.8px;margin:0 auto 25px;max-width:900px}
-h1 em{color:var(--pink);font-weight:500}
-.lead{font-size:16px;line-height:1.8;color:var(--muted);max-width:510px;margin:0 auto 34px}
-.btn{border:0;border-radius:999px;padding:15px 27px;background:linear-gradient(120deg,#f5b3c4,#d97697);color:#2a1420;font:700 13px 'DM Sans';letter-spacing:.5px;cursor:pointer;box-shadow:0 10px 35px #d9769740;transition:.25s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 14px 40px #d9769766}
-.text-link{display:block;margin-top:19px;color:#d8bfc9;font-size:12px;text-decoration:none;letter-spacing:.5px}
-.orbit{position:absolute;width: min(72vw,650px);height:min(72vw,650px);border:1px solid #f6a9bd1a;border-radius:50%;pointer-events:none}
-.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #f6a9bd16;border-radius:50%;inset:9%}
-.orbit:after{inset:20%}
-.float-heart{position:absolute;color:#f6a9bd;opacity:.5;animation:drift 7s ease-in-out infinite}
-.h1{left:12%;top:25%;font-size:22px}.h2{right:13%;top:30%;font-size:14px;animation-delay:1.4s}.h3{right:20%;bottom:22%;font-size:25px;animation-delay:2.5s}
-@keyframes drift{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-22px) rotate(8deg)}}
-section{padding:105px 22px}.section-inner{max-width:1040px;margin:auto}.center{text-align:center}
-.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
-h2{font-size:clamp(38px,5vw,60px);line-height:1.1;margin:16px 0}
-.sub{color:var(--muted);line-height:1.8;max-width:560px;margin:0 auto}
-.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:55px}
-.story-card{min-height:270px;border:1px solid #f4c5d21c;border-radius:20px;padding:34px;background:linear-gradient(145deg,#ffffff0b,#ffffff03);position:relative;overflow:hidden}
-.story-card:after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:#e68ca51a;right:-45px;bottom:-65px}
-.card-num{font-family:'Playfair Display';font-size:42px;color:#f6a9bd55}
-.story-card h3{font:500 25px 'Playfair Display';margin:18px 0 10px}
-.story-card p{color:var(--muted);font-size:14px;line-height:1.8;margin:0;max-width:360px}
-.quote{background:linear-gradient(135deg,#542b43,#2b1b2c);text-align:center;border-block:1px solid #f5b5c31c}
-.quote blockquote{font:italic 500 clamp(26px,4vw,43px)/1.35 'Playfair Display';max-width:800px;margin:22px auto;color:#fff0f4}
-.proposal{padding:120px 22px;text-align:center}
-.proposal-panel{max-width:850px;margin:auto;padding:70px 25px;border:1px solid #f6a9bd35;border-radius:28px;background:radial-gradient(ellipse at center,#6b354c66,transparent 70%),#ffffff05}
-.proposal h2{font-size:clamp(42px,7vw,76px);margin:20px auto}
-.proposal p{color:var(--muted);line-height:1.8}
-.actions{display:flex;gap:14px;justify-content:center;align-items:center;margin-top:32px;flex-wrap:wrap}
-.btn-outline{background:transparent;border:1px solid #f6a9bd70;color:var(--ink);box-shadow:none}
-#response{min-height:32px;margin-top:26px;color:var(--pink);font-family:'Playfair Display';font-size:24px}
-footer{padding:28px;text-align:center;color:#9d8492;font-size:11px;letter-spacing:1px;border-top:1px solid #ffffff12}
-.spark{position:fixed;pointer-events:none;z-index:20;animation:pop 1.6s ease-out forwards}
-@keyframes pop{0%{opacity:1;transform:translateY(0) scale(.5)}100%{opacity:0;transform:translateY(-120px) scale(1.4)}}
-@media(max-width:650px){nav{height:66px;padding:0 19px}.nav-note{font-size:9px;letter-spacing:1.5px}.hero{min-height:calc(90svh - 66px)}.story-grid{grid-template-columns:1fr}.story-card{min-height:220px}section{padding:78px 20px}.proposal-panel{padding:55px 18px}.h1{left:6%}.h2{right:6%}}
-</style>
-</head>
-<body>
-<div class="grain"></div>
-<nav><div class="brand">a little <span>♡</span> story</div><div class="nav-note">made with a little extra love</div></nav>
-<main>
-<section class="hero" id="home">
-<div class="orbit"></div><span class="float-heart h1">♡</span><span class="float-heart h2">✧</span><span class="float-heart h3">♡</span>
-<div style="position:relative">
-<div class="eyebrow">A note from the heart</div>
-<h1>Some people make<br>the world feel <em>softer.</em></h1>
-<p class="lead">And then there are people who make ordinary moments feel like the ones you want to keep forever.</p>
-<button class="btn" onclick="document.querySelector('#story').scrollIntoView({behavior:'smooth'})">There’s something for you <span>↗</span></button>
-<a class="text-link" href="#question">psst… there's a question at the end</a>
-</div></section>
-<section id="story"><div class="section-inner center">
-<div class="kicker">A few little things</div><h2>It's the little things.</h2><p class="sub">Not every beautiful story begins with fireworks. Sometimes, it begins with a smile, a conversation, or a moment that stays with you.</p>
-<div class="story-grid">
-<article class="story-card"><div class="card-num">01</div><h3>The unexpected</h3><p>Somehow, a simple hello can turn into the best part of an ordinary day.</p></article>
-<article class="story-card"><div class="card-num">02</div><h3>The little details</h3><p>The laughs, the tiny moments, and all the things that make someone wonderfully them.</p></article>
-<article class="story-card"><div class="card-num">03</div><h3>The feeling</h3><p>That quiet happiness that appears for no reason… except that someone crossed your mind.</p></article>
-<article class="story-card"><div class="card-num">04</div><h3>What's next</h3><p>Maybe the best part of a story is that you don't know exactly where it will go.</p></article>
-</div></div></section>
-<section class="quote"><div class="section-inner"><div class="kicker">If I could put it into words</div><blockquote>“Somewhere between the little moments, you became my favourite thought.”</blockquote><div style="color:#e9c99e;font-size:11px;letter-spacing:2px">— WITH LOVE</div></div></section>
-<section class="proposal" id="question"><div class="proposal-panel">
-<div class="kicker">One last thing…</div><div style="font-size:35px;color:#f6a9bd;margin:18px">♡</div>
-<h2>Will you make<br>this story <em style="color:#f6a9bd">ours?</em></h2>
-<p>No pressure. Just a little question, from someone who thinks you're pretty special.</p>
-<div class="actions"><button class="btn" onclick="sayYes()">Yes, I'd love to ♡</button><button class="btn btn-outline" id="noBtn" onclick="playfulNo()">Let me think…</button></div>
-<div id="response" aria-live="polite"></div>
-</div></section>
-</main>
-<footer>MADE WITH LOVE · <span id="year"></span></footer>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+*{box-sizing:border-box}body{margin:0;background:#17000b;color:#fff2f5;font-family:'DM Sans',sans-serif;overflow-x:hidden}.screen{position:fixed;inset:0;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden;transition:opacity .65s,transform .65s;z-index:2}.hidden{opacity:0;pointer-events:none;transform:scale(1.025);z-index:0}
+#loader{flex-direction:column;gap:18px;background:radial-gradient(ellipse at center,#7d123f,#350019 48%,#150009)}.loaderheart{font-size:78px;filter:drop-shadow(0 0 24px #ff478d);animation:beat 1s infinite}.loadertxt{font:italic 27px 'Playfair Display'}.bar{width:150px;height:3px;background:#ffffff30;overflow:hidden;border-radius:9px}.bar:after{content:"";display:block;height:100%;width:0;background:#ff83ac;animation:load 1.8s ease forwards}@keyframes load{to{width:100%}}@keyframes beat{50%{transform:scale(1.18)}}
+#intro{background:radial-gradient(ellipse at 50% 40%,#74113d,#3b001e 48%,#160009)}#intro:before,#intro:after{content:"";position:absolute;width:78vmin;height:78vmin;border:1px solid #ff78a522;border-radius:50%;animation:spin 30s linear infinite}#intro:after{width:61vmin;height:61vmin;border-style:dashed;animation-direction:reverse}@keyframes spin{to{transform:rotate(360deg)}}.content{position:relative;z-index:1;max-width:720px}.envelope{font-size:58px;margin-bottom:18px;filter:drop-shadow(0 7px 18px #ff2d7555);animation:bob 3s infinite}@keyframes bob{50%{transform:translateY(-10px) rotate(3deg)}}h1{font:800 clamp(40px,8vw,70px)/1.12 'Playfair Display';margin:0 auto 42px;text-shadow:0 5px 30px #ff4b8840}h1 span,.accent{color:#ff9cbd}.enter,.action{border:3px solid #ffd35d;border-radius:100px;padding:18px 42px;background:linear-gradient(110deg,#ff3e83,#ff176b);color:white;font:700 19px 'DM Sans';cursor:pointer;box-shadow:0 0 0 7px #ffcf4b20,0 15px 45px #ff176b50;transition:.25s}.enter:hover,.action:hover{transform:translateY(-4px) scale(1.03)}.hint{font-size:12px;letter-spacing:1px;color:#f5b6ca;margin-top:25px}.float{position:absolute;bottom:-50px;color:#ff4e91;opacity:.7;animation:rise linear infinite;filter:drop-shadow(0 0 8px #ff176b)}@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+#story{display:block;overflow-y:auto;background:radial-gradient(ellipse at 50% 0%,#621032,#21000f 58%,#130008);padding:0 20px 55px}.top{display:flex;justify-content:space-between;max-width:900px;margin:auto;padding:24px 0;color:#f6b8cc;font-size:11px;letter-spacing:1.6px;text-transform:uppercase}.top b{font:600 21px 'Playfair Display';text-transform:none;letter-spacing:0;color:white}.wrap{max-width:850px;margin:7vh auto 0}.tag{color:#ffd35d;font-size:11px;letter-spacing:3px;text-transform:uppercase}.heading{font:600 clamp(40px,7vw,68px)/1.12 'Playfair Display';margin:18px 0}.copy{max-width:560px;margin:auto;color:#f0cbd7;line-height:1.9;font-size:15px}.divider{color:#ff5a96;font-size:25px;margin:35px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:48px 0}.card{border:1px solid #ff9fbd35;background:linear-gradient(145deg,#ffffff12,#ffffff04);border-radius:19px;padding:25px 18px;min-height:180px;text-align:left}.num{color:#ff83ac;font:600 29px 'Playfair Display'}.card h3{font:600 21px 'Playfair Display';margin:15px 0 8px}.card p{font-size:13px;line-height:1.7;color:#e8c6d2;margin:0}.note{margin:50px auto 65px;padding:38px 25px;max-width:680px;border:1px solid #ffb4ca45;border-radius:22px;background:#ffffff09}.note p{font:italic 500 clamp(23px,4vw,34px)/1.45 'Playfair Display';margin:0}.question{padding:65px 20px 50px;background:linear-gradient(140deg,#510c2c,#260014);border:1px solid #ff9fbd38;border-radius:26px;max-width:760px;margin:0 auto 30px}.question h2{font:600 clamp(37px,6vw,58px)/1.15 'Playfair Display';margin:15px 0}.question p{color:#f0cbd7;line-height:1.8}.actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:27px}.action{border:0;padding:15px 25px;font-size:14px}.maybe{background:transparent;border:1px solid #ffb2ca88;color:white;box-shadow:none}#answer{min-height:42px;margin-top:25px;color:#ff9dbb;font:italic 24px 'Playfair Display'}footer{padding:20px;color:#c28da2;font-size:11px;letter-spacing:2px}@media(max-width:650px){.cards{grid-template-columns:1fr;gap:12px;margin:35px 0}.card{min-height:auto;padding:21px}.wrap{margin-top:6vh}.question{padding:45px 17px}.enter{font-size:17px;padding:17px 34px}}@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;scroll-behavior:auto!important}}
+</style></head><body>
+<section class="screen" id="loader"><div class="loaderheart">💗</div><div class="loadertxt">Preparing a little love…</div><div class="bar"></div></section>
+<section class="screen hidden" id="intro"><div class="content"><div class="envelope">💌</div><h1> Ankit has a question<br>for someone <span>special</span></h1><button class="enter" onclick="enterStory()">Tap to enter 💖</button><div class="hint">A tiny surprise, made just for you</div></div></section>
+<main class="screen hidden" id="story"><div class="top"><b>♡ just for you</b><span>A LITTLE LOVE STORY</span></div><div class="wrap"><div class="tag">Before I ask you something…</div><h2 class="heading">You make ordinary<br>moments feel <em class="accent">magical.</em></h2><p class="copy">I wanted to make something a little different for you. Not a big speech, not a perfect poem — just a small corner of the internet to say that you make my days brighter.</p><div class="divider">♡　✦　♡</div><div class="tag">A few things I adore</div><div class="cards"><article class="card"><div class="num">01</div><h3>Your smile</h3><p>It has a way of making even the busiest day feel lighter.</p></article><article class="card"><div class="num">02</div><h3>Your little ways</h3><p>The small things you do without realizing how lovely they are.</p></article><article class="card"><div class="num">03</div><h3>That feeling</h3><p>How one thought of you can turn a normal moment into a happy one.</p></article></div><div class="note"><p>“If I could choose one place to be, it would be wherever your smile is.”</p></div><section class="question"><div class="tag">Okay… here's my question</div><div style="font-size:38px;margin:15px">💗</div><h2>Will you make<br>this story <em class="accent">ours?</em></h2><p>No pressure. Just a little question from someone who thinks you're pretty special.</p><div class="actions"><button class="action" onclick="yes()">Yes, of course! 💖</button><button class="action maybe" onclick="maybe()">I need a moment…</button></div><div id="answer" aria-live="polite"></div></section><footer>MADE WITH A LITTLE EXTRA LOVE · AJAY ♡</footer></div></main>
 <script>
-document.getElementById('year').textContent=new Date().getFullYear();
-function sayYes(){document.getElementById('response').textContent="You just made this moment unforgettable. ♡";for(let i=0;i<24;i++){const s=document.createElement('span');s.className='spark';s.textContent=['♡','✦','♥'][i%3];s.style.left=(10+Math.random()*80)+'vw';s.style.top=(35+Math.random()*45)+'vh';s.style.fontSize=(14+Math.random()*22)+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),1700)}}
-let noCount=0;function playfulNo(){noCount++;const b=document.getElementById('noBtn');const r=document.getElementById('response');if(noCount===1){r.textContent="Take your time… I'll be right here. ♡"}else{r.textContent="That button is getting a little shy. 😊";b.style.transform=`translate(${Math.random()*24-12}px,${Math.random()*12-6}px)`}}
-</script>
-</body></html>
+const loader=document.getElementById('loader'),intro=document.getElementById('intro'),story=document.getElementById('story');function show(el){[loader,intro,story].forEach(x=>x.classList.add('hidden'));el.classList.remove('hidden')}function floaties(parent,n){for(let i=0;i<n;i++){let h=document.createElement('span');h.className='float';h.textContent=['♥','♡','✦','💗'][i%4];h.style.left=Math.random()*100+'%';h.style.animationDuration=(7+Math.random()*8)+'s';h.style.animationDelay=(-Math.random()*12)+'s';h.style.fontSize=(15+Math.random()*22)+'px';parent.appendChild(h)}}floaties(intro,18);setTimeout(()=>show(intro),2100);function enterStory(){show(story);story.scrollTop=0;floaties(story,12)}function yes(){document.getElementById('answer').textContent='You just made my heart so happy! 💖';for(let i=0;i<35;i++){let h=document.createElement('span');h.className='float';h.textContent=['💗','♥','✨'][i%3];h.style.left=Math.random()*100+'%';h.style.animationDuration=(3+Math.random()*3)+'s';h.style.fontSize=(20+Math.random()*22)+'px';story.appendChild(h);setTimeout(()=>h.remove(),6500)}}function maybe(){document.getElementById('answer').textContent='Take all the time you need. I’ll be right here. ♡'}
+</script></body></html>
